@@ -1,0 +1,30 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Linux
+*~
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs e temporários
+*.log
+*.tmp
+*.bak
+
+# Vídeos e áudios (arquivos pesados — usar links do YouTube)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.mp3
+*.wav
