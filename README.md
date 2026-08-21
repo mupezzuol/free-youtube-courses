@@ -1,4 +1,4 @@
-# Cursos Gratuitos no YouTube
+# Curso Completo em um só vídeo!
 
 Repositório de apoio da playlist **"Curso Completo Em Um Só Vídeo"**, tudo que você precisa saber sobre um tema em um único vídeo, direto ao ponto, sem enrolação.
 
@@ -14,9 +14,9 @@ Acesse o curso pelo link abaixo, acompanhe o vídeo e use os materiais como refe
 
 ## Cursos
 
-| Curso | Descrição | Status | Link do curso |
-|-------|-----------|--------|---------------|
-| [🐳 Docker](./docker/) | Do zero ao avançado — containers, imagens, volumes, redes e muito mais | 🟡 Em andamento | [🎬 Assistir](https://www.youtube.com/@mupezzuol) |
+| Curso | Descrição | Link do curso |
+|-------|-----------|---------------|
+| [🐳 Docker](./docker/) | Do zero ao avançado — containers, imagens, volumes, redes e muito mais | [🎬 Assistir](https://www.youtube.com/@mupezzuol) |
 
 ---
 

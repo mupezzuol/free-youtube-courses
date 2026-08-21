@@ -1,36 +1,21 @@
-# 🐳 Docker — Do Zero ao Avançado
+# 🐳 Docker
 
-Materiais de apoio do curso de Docker publicado no canal **[@mupezzuol](https://www.youtube.com/@mupezzuol)**.
+Materiais de apoio do curso de Docker publicado no meu canal **[Murillo Pezzuol](https://www.youtube.com/@mupezzuol)**.
 
-🎬 **Playlist no YouTube:** _em breve_
-
----
-
-## Conteúdo do curso
-
-### Aula 1 — Introdução e Conceitos Fundamentais
-> _O que é Docker, por que usar, diferença entre container e VM_
-
-| Tipo | Arquivo | Descrição |
-|------|---------|-----------|
-| 🖼️ Diagrama | — | _em breve_ |
+- 🎬 **Link do curso no YouTube:** [Assistir!](https://www.youtube.com/@mupezzuol)
 
 ---
 
-### Aula 2 — Instalação e Primeiros Comandos
-> _Instalando o Docker, rodando o primeiro container_
+## Materiais
 
-| Tipo | Arquivo | Descrição |
-|------|---------|-----------|
-| 🖼️ Diagrama | — | _em breve_ |
-
----
-
-> As aulas e materiais serão adicionados conforme os vídeos forem publicados.
+| Tipo | Material | Descrição |
+|------|----------|-----------|
+| 🖼️ Diagrama | _em breve_ | — |
+| 📁 Código | _em breve_ | — |
 
 ---
 
-## Referências externas
+## Referências
 
 - [Documentação oficial do Docker](https://docs.docker.com)
 - [Docker Hub](https://hub.docker.com)
